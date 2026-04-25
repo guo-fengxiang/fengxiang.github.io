@@ -29,8 +29,8 @@ defaults:
 
 
 
-# External gems
-gems:
+# External plugins
+plugins:
   - jekyll-paginate
   - jemoji
   - jekyll-seo-tag
